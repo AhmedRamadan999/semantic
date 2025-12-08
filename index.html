@@ -4,32 +4,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Coffeshop</title>
+    
+    <style>
+        body{
+            background-image: linear-gradient( rgba(44, 7, 7, 0.59), white);
+            background-repeat: no-repeat;
+            height: 1000px;
+            background-size: cover;
+        }
+        #color {
+            color: rgb(173, 6, 6);
+        }
 
+        .myClass {
+            color: rgb(37, 0, 187);
+        }
+    </style>
+
+<link rel="stylesheet" href="multi.css">
 </head>
 
 <body>
     <header>
-        <nav>
-            <ul>
-                <li><a href="#index.html">Home</a></li>
+        <h1 style="text-shadow: 2px 2px 10px black; text-align: center;">coffee shop</h1>
+        <nav class="nav">
+            <ul style="list-style: none;">
+                <li><a href="#index.html" class="home">Home</a></li>
                 <li><a href="#about.html">About us</a></li>
                 <li><a href="#contact.html">Contact</a></li>
             </ul>
         </nav>
-        <h1>coffee shop</h1>
+        
 
 
 
     </header>
     <main>
         <section>
-            <a href id="index.html">Home</a>
+            <a href id="index.html" class="Home">Home</a>
 
             <img src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg" alt="thanks for photograper"
                 width="400">
 
-            <p>Lorem ipsum dolor sit,<strong> amet consectetur adipisicing elit.</strong> Ullam eveniet nesciunt,
+            <p>Lorem ipsum dolor sit,<strong id="color"> amet consectetur adipisicing elit.</strong> Ullam eveniet
+                nesciunt,
                 obcaecati
                 soluta dicta, harum
                 veritatis repellendus quibusdam quos iure nisi voluptates laudantium sapiente delectus praesentium
@@ -75,7 +94,7 @@
         </section>
         <section>
             <table border="1">
-                <h2>Opening Time🕐</h2>
+                <h2 class="myClass">Opening Time🕐</h2>
                 <tr>
                     <th>Day</th>
                     <th>Houre</th>
@@ -108,7 +127,7 @@
                 <br>
                 <br>
                 <label for="Email">Email</label>
-                <input type="Email" name="Email" id="Email">
+                <input type="Email" name="Email" id="Email" class="tag">
                 <br>
                 <br>
                 <label for="Message">text us</label>

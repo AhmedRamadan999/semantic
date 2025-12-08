@@ -1,0 +1,10 @@
+body{
+    background-image: url(https://placedog.net/640/480?random);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    
+}
+.img{
+    background-position: center;
+}
